@@ -7,271 +7,240 @@
   <meta name="description" content="Marina Couto, nutricionista clínica e esportiva (CRN-4 12345). Currículo, especialidades, atendimentos e contato.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Ilustrações de alimentos reutilizadas pelo site -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
-      <symbol id="tomate" viewBox="0 0 100 100">
-        <circle cx="50" cy="50" r="46" fill="#e8553a"/>
-        <circle cx="50" cy="50" r="38" fill="#f26b4f"/>
-        <g fill="#ffd9c7"><ellipse cx="50" cy="30" rx="7" ry="10"/><ellipse cx="31" cy="60" rx="7" ry="10" transform="rotate(-60 31 60)"/><ellipse cx="69" cy="60" rx="7" ry="10" transform="rotate(60 69 60)"/></g>
-        <circle cx="50" cy="50" r="7" fill="#c9402a"/>
-      </symbol>
-      <symbol id="folha" viewBox="0 0 100 100">
-        <path d="M12 88 C 10 40, 40 10, 90 10 C 90 60, 60 90, 12 88 Z" fill="#5c9e3d"/>
-        <path d="M14 86 C 40 60, 60 40, 86 14" stroke="#c6e86b" stroke-width="4" fill="none" stroke-linecap="round"/>
-      </symbol>
-      <symbol id="abacate" viewBox="0 0 100 100">
-        <path d="M50 6 C 70 6, 80 30, 86 52 C 94 80, 74 96, 50 96 C 26 96, 6 80, 14 52 C 20 30, 30 6, 50 6 Z" fill="#2f5d2a"/>
-        <path d="M50 14 C 66 14, 74 34, 79 54 C 85 76, 70 88, 50 88 C 30 88, 15 76, 21 54 C 26 34, 34 14, 50 14 Z" fill="#cfe58a"/>
-        <circle cx="50" cy="62" r="17" fill="#9a5a2c"/>
-      </symbol>
-      <symbol id="limao" viewBox="0 0 100 100">
-        <circle cx="50" cy="50" r="46" fill="#f2c230"/>
-        <circle cx="50" cy="50" r="39" fill="#fff3b8"/>
-        <g stroke="#f2c230" stroke-width="3"><line x1="50" y1="12" x2="50" y2="88"/><line x1="12" y1="50" x2="88" y2="50"/><line x1="23" y1="23" x2="77" y2="77"/><line x1="77" y1="23" x2="23" y2="77"/></g>
-      </symbol>
-      <symbol id="cenoura" viewBox="0 0 100 100">
-        <path d="M30 34 L 70 30 L 52 96 Z" fill="#f29f3d"/>
-        <g stroke="#d9822a" stroke-width="3" stroke-linecap="round"><line x1="40" y1="50" x2="52" y2="49"/><line x1="46" y1="68" x2="55" y2="67"/></g>
-        <path d="M50 32 C 40 18, 36 10, 38 4 M50 32 C 50 18, 52 8, 56 2 M50 32 C 58 20, 66 14, 72 12" stroke="#5c9e3d" stroke-width="6" fill="none" stroke-linecap="round"/>
-      </symbol>
-      <symbol id="brocolis" viewBox="0 0 100 100">
-        <path d="M44 56 L 40 94 L 60 94 L 56 56 Z" fill="#8cc152"/>
-        <g fill="#3f7d2c"><circle cx="34" cy="40" r="18"/><circle cx="66" cy="40" r="18"/><circle cx="50" cy="26" r="20"/><circle cx="50" cy="50" r="16"/></g>
-      </symbol>
+      <symbol id="tomate" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#e8553a"/><circle cx="50" cy="50" r="38" fill="#f26b4f"/><g fill="#ffd9c7"><ellipse cx="50" cy="30" rx="7" ry="10"/><ellipse cx="31" cy="60" rx="7" ry="10" transform="rotate(-60 31 60)"/><ellipse cx="69" cy="60" rx="7" ry="10" transform="rotate(60 69 60)"/></g><circle cx="50" cy="50" r="7" fill="#c9402a"/></symbol>
+      <symbol id="folha" viewBox="0 0 100 100"><path d="M12 88 C 10 40, 40 10, 90 10 C 90 60, 60 90, 12 88 Z" fill="#5c9e3d"/><path d="M14 86 C 40 60, 60 40, 86 14" stroke="#c6e86b" stroke-width="4" fill="none" stroke-linecap="round"/></symbol>
+      <symbol id="abacate" viewBox="0 0 100 100"><path d="M50 6 C 70 6, 80 30, 86 52 C 94 80, 74 96, 50 96 C 26 96, 6 80, 14 52 C 20 30, 30 6, 50 6 Z" fill="#2f5d2a"/><path d="M50 14 C 66 14, 74 34, 79 54 C 85 76, 70 88, 50 88 C 30 88, 15 76, 21 54 C 26 34, 34 14, 50 14 Z" fill="#cfe58a"/><circle cx="50" cy="62" r="17" fill="#9a5a2c"/></symbol>
+      <symbol id="limao" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#f2c230"/><circle cx="50" cy="50" r="39" fill="#fff3b8"/><g stroke="#f2c230" stroke-width="3"><line x1="50" y1="12" x2="50" y2="88"/><line x1="12" y1="50" x2="88" y2="50"/><line x1="23" y1="23" x2="77" y2="77"/><line x1="77" y1="23" x2="23" y2="77"/></g></symbol>
+      <symbol id="cenoura" viewBox="0 0 100 100"><path d="M30 34 L 70 30 L 52 96 Z" fill="#f29f3d"/><g stroke="#d9822a" stroke-width="3" stroke-linecap="round"><line x1="40" y1="50" x2="52" y2="49"/><line x1="46" y1="68" x2="55" y2="67"/></g><path d="M50 32 C 40 18, 36 10, 38 4 M50 32 C 50 18, 52 8, 56 2 M50 32 C 58 20, 66 14, 72 12" stroke="#5c9e3d" stroke-width="6" fill="none" stroke-linecap="round"/></symbol>
+      <symbol id="brocolis" viewBox="0 0 100 100"><path d="M44 56 L 40 94 L 60 94 L 56 56 Z" fill="#8cc152"/><g fill="#3f7d2c"><circle cx="34" cy="40" r="18"/><circle cx="66" cy="40" r="18"/><circle cx="50" cy="26" r="20"/><circle cx="50" cy="50" r="16"/></g></symbol>
+      <symbol id="frango" viewBox="0 0 100 100"><ellipse cx="50" cy="52" rx="44" ry="30" fill="#c98a4b"/><ellipse cx="50" cy="50" rx="38" ry="24" fill="#e2a868"/><g stroke="#8a5528" stroke-width="5" stroke-linecap="round"><line x1="22" y1="40" x2="40" y2="62"/><line x1="40" y1="34" x2="58" y2="66"/><line x1="58" y1="32" x2="76" y2="58"/></g></symbol>
+      <symbol id="grao" viewBox="0 0 100 100"><g fill="#e9d29a"><ellipse cx="30" cy="34" rx="9" ry="6"/><ellipse cx="52" cy="28" rx="9" ry="6" transform="rotate(30 52 28)"/><ellipse cx="72" cy="40" rx="9" ry="6"/><ellipse cx="40" cy="54" rx="9" ry="6" transform="rotate(-20 40 54)"/><ellipse cx="62" cy="60" rx="9" ry="6"/><ellipse cx="28" cy="70" rx="9" ry="6" transform="rotate(40 28 70)"/><ellipse cx="50" cy="76" rx="9" ry="6"/><ellipse cx="74" cy="74" rx="9" ry="6" transform="rotate(-30 74 74)"/></g></symbol>
+      <symbol id="seta" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     </defs>
   </svg>
 
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
   <header class="topbar">
-    <a class="brand" href="#">MARINA<span>couto</span></a>
-    <nav aria-label="Seções">
+    <div class="tb-left">
+      <a class="brand" href="#inicio"><svg aria-hidden="true"><use href="#tomate"/></svg>Marina<b>Couto</b></a>
+    </div>
+    <nav class="tb-nav" aria-label="Seções">
       <a href="#sobre">Sobre</a>
       <a href="#objetivos">Objetivos</a>
-      <a href="#experiencia">Currículo</a>
+      <a href="#curriculo">Currículo</a>
       <a href="#contato">Contato</a>
     </nav>
-    <a class="btn btn-lime" href="#contato">Agendar consulta</a>
+    <div class="tb-right">
+      <a class="tb-link" href="https://wa.me/5521999999999">Já é paciente?</a>
+      <a class="pill-btn" href="#contato"><span class="ico"><svg aria-hidden="true"><use href="#seta"/></svg></span>Agendar</a>
+    </div>
   </header>
+
+  <nav class="index" aria-label="Índice da página">
+    <a href="#inicio">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#objetivos">Objetivos</a>
+    <a href="#atuacao">Atuação</a>
+    <a href="#perfis">Perfis</a>
+    <a href="#prato">Prato</a>
+    <a href="#curriculo">Currículo</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <a class="contact-tab" href="#contato"><svg aria-hidden="true"><use href="#seta"/></svg>Fale comigo</a>
 
   <main id="conteudo">
     <!-- HERO -->
-    <section class="hero">
-      <svg class="float f1" aria-hidden="true"><use href="#folha"/></svg>
-      <svg class="float f2" aria-hidden="true"><use href="#tomate"/></svg>
-      <svg class="float f3" aria-hidden="true"><use href="#limao"/></svg>
-      <svg class="float f4" aria-hidden="true"><use href="#cenoura"/></svg>
+    <section id="inicio" class="screen hero">
+      <p class="chip chip-plain">É um estilo de vida <span aria-hidden="true">🌱</span></p>
+      <h1>Coma bem, coma real,<br>coma com a Marina.</h1>
 
-      <div class="hero-text">
-        <p class="script">É um estilo de vida</p>
-        <h1><span>Coma real.</span> <span>Coma bem.</span> <span class="hl">Coma sem culpa.</span></h1>
-        <p class="lead">Sou Marina Couto, nutricionista clínica e esportiva no Rio de Janeiro (CRN-4 12345). Planos alimentares feitos para a sua rotina, sem dieta da moda.</p>
-        <div class="hero-actions">
-          <a class="btn btn-dark" href="#contato">Agendar consulta</a>
-          <a class="btn btn-outline" href="#experiencia">Ver currículo</a>
+      <div class="hero-plate" aria-hidden="true">
+        <div class="dish">
+          <svg class="i i1"><use href="#brocolis"/></svg>
+          <svg class="i i2"><use href="#tomate"/></svg>
+          <svg class="i i3"><use href="#folha"/></svg>
+          <svg class="i i4"><use href="#frango"/></svg>
+          <svg class="i i5"><use href="#cenoura"/></svg>
+          <svg class="i i6"><use href="#grao"/></svg>
         </div>
+        <span class="tag t-veg"><svg><use href="#brocolis"/></svg>Vegetais</span>
+        <span class="tag t-grain"><svg><use href="#grao"/></svg>Grãos</span>
+        <span class="tag t-prot"><svg><use href="#frango"/></svg>Proteínas</span>
       </div>
 
-      <div class="hero-bowls" aria-hidden="true">
-        <div class="bowl b-veg"><svg><use href="#brocolis"/></svg><svg><use href="#folha"/></svg><svg><use href="#cenoura"/></svg><span>Vegetais</span></div>
-        <div class="bowl b-grain"><svg><use href="#limao"/></svg><span>Grãos</span></div>
-        <div class="bowl b-prot"><svg><use href="#abacate"/></svg><svg><use href="#tomate"/></svg><span>Proteínas</span></div>
+      <div class="hero-corner">
+        <div class="chips"><span class="chip">Ciência</span><span class="chip">Real</span><span class="chip">Sob medida</span></div>
+        <p class="corner-title">Do consultório<br>para a sua mesa</p>
+        <p class="muted small">Nutricionista clínica e esportiva no Rio de Janeiro. CRN-4 12345.</p>
       </div>
     </section>
 
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track">
-        <span>Ciência</span><span>Comida de verdade</span><span>Sob medida</span>
-        <span>Ciência</span><span>Comida de verdade</span><span>Sob medida</span>
-        <span>Ciência</span><span>Comida de verdade</span><span>Sob medida</span>
-        <span>Ciência</span><span>Comida de verdade</span><span>Sob medida</span>
-      </div>
-    </div>
-
     <!-- SOBRE -->
-    <section id="sobre" class="about wrap">
-      <div>
-        <h2>Nutrição caseira, pensada pra você.</h2>
-      </div>
-      <div class="about-body">
-        <p>Comecei na nutrição hospitalar, acompanhando pacientes com diabetes, hipertensão e doença renal. Ali aprendi que o melhor plano alimentar é o que você consegue seguir numa terça-feira comum, com pressa e geladeira vazia.</p>
-        <p>Hoje atendo em consultório, acompanho corredores e ciclistas amadores e faço educação alimentar em empresas. Meu trabalho é transformar evidência científica em lista de compras, marmita e escolhas reais.</p>
-        <dl class="stats">
-          <div><dt>Anos de prática</dt><dd>9</dd></div>
-          <div><dt>Pacientes</dt><dd>1.800+</dd></div>
-          <div><dt>Atendimento</dt><dd>Presencial e online</dd></div>
-        </dl>
+    <section id="sobre" class="screen about">
+      <div class="orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+      <h2>Nutrição de verdade,<br>do hospital ao consultório</h2>
+      <p class="about-text muted">Comecei na nutrição hospitalar, cuidando de pacientes com diabetes, hipertensão e doença renal. Ali aprendi que o melhor plano é o que você consegue seguir numa terça-feira comum, com pressa e geladeira vazia. Hoje transformo ciência em lista de compras, marmita e escolhas reais.</p>
+      <div class="info-card">
+        <svg aria-hidden="true"><use href="#folha"/></svg>
+        <h3>9 anos de prática</h3>
+        <p class="muted small">Mais de 1.800 pacientes acompanhados, presencialmente e online.</p>
       </div>
     </section>
 
     <!-- OBJETIVOS -->
-    <section id="objetivos" class="goals">
-      <div class="wrap">
-        <h2 class="center">Qualquer que seja o seu objetivo</h2>
-        <p class="sub center">Cada plano começa pela sua meta e pela sua rotina.</p>
-        <div class="goal-grid">
-          <article class="goal g-gain">
-            <svg class="goal-ico" aria-hidden="true"><use href="#abacate"/></svg>
-            <h3>Ganhar massa</h3>
-            <p>Distribuição de proteína ao longo do dia, refeições pré e pós-treino e suplementação só quando faz sentido.</p>
-            <ul><li>Omelete de espinafre com pão integral</li><li>Frango, arroz e feijão com legumes</li></ul>
-          </article>
-          <article class="goal g-keep">
-            <svg class="goal-ico" aria-hidden="true"><use href="#limao"/></svg>
-            <h3>Manter e cuidar da saúde</h3>
-            <p>Controle de glicemia, colesterol e pressão com ajustes simples e sustentáveis no dia a dia.</p>
-            <ul><li>Bowl de quinoa com grão-de-bico</li><li>Peixe assado com salada colorida</li></ul>
-          </article>
-          <article class="goal g-lose">
-            <svg class="goal-ico" aria-hidden="true"><use href="#folha"/></svg>
-            <h3>Emagrecer</h3>
-            <p>Déficit calórico sem passar fome, com foco em saciedade, comportamento e prazer em comer.</p>
-            <ul><li>Iogurte natural com frutas e aveia</li><li>Sopa de legumes com carne magra</li></ul>
-          </article>
+    <section id="objetivos" class="screen goals">
+      <div class="goal-list">
+        <div class="goal" data-open="false">
+          <button class="goal-head" aria-expanded="false"><span class="g-name">Ganhar massa</span><span class="chip chip-dot">Melhorar performance</span></button>
+          <div class="goal-body">
+            <div class="g-top"><div class="ring" style="--p:64"><span>64%</span></div></div>
+            <div class="g-nums"><div><small>Proteína hoje</small><b>90 g</b></div><div class="right"><small>Meta diária</small><b>140 g</b></div></div>
+            <div class="bar"><span style="--w:64%"></span></div>
+            <ul class="meals"><li><small>Café</small>Omelete de espinafre</li><li><small>Almoço</small>Frango, arroz e feijão</li><li><small>Jantar</small>Salmão com batata-doce</li></ul>
+          </div>
+        </div>
+        <div class="goal" data-open="false">
+          <button class="goal-head" aria-expanded="false"><span class="g-name">Manter e cuidar da saúde</span><span class="chip chip-dot">Hábitos saudáveis</span></button>
+          <div class="goal-body">
+            <div class="g-top"><div class="ring" style="--p:85"><span>85%</span></div></div>
+            <div class="g-nums"><div><small>Glicemia de jejum</small><b>112</b></div><div class="right"><small>Meta</small><b>&lt; 99</b></div></div>
+            <div class="bar"><span style="--w:85%"></span></div>
+            <ul class="meals"><li><small>Café</small>Iogurte com aveia e frutas</li><li><small>Almoço</small>Bowl de quinoa e grão-de-bico</li><li><small>Jantar</small>Peixe assado com salada</li></ul>
+          </div>
+        </div>
+        <div class="goal is-open" data-open="true">
+          <button class="goal-head" aria-expanded="true"><span class="g-name">Emagrecer</span><span class="chip chip-dot">Alimentação limpa</span></button>
+          <div class="goal-body">
+            <div class="g-top"><div class="ring" style="--p:78"><span>78%</span></div></div>
+            <div class="g-nums"><div><small>Consumo atual (kcal)</small><b>2.200</b></div><div class="right"><small>Meta (kcal)</small><b>1.900</b></div></div>
+            <div class="bar"><span style="--w:78%"></span></div>
+            <ul class="meals"><li><small>Café</small>Overnight oats</li><li><small>Almoço</small>Salada de espinafre, nozes e cranberry</li><li><small>Jantar</small>Frango ao limão com ervas</li></ul>
+          </div>
         </div>
       </div>
+      <h2 class="goals-title">Qualquer que seja<br>o seu objetivo</h2>
     </section>
 
-    <!-- ONDE ATUEI -->
-    <section class="partners wrap" aria-label="Onde já atuei">
-      <p>Onde já atuei e estudei</p>
-      <ul>
+    <!-- ATUAÇÃO -->
+    <section id="atuacao" class="screen partners">
+      <ul class="logo-cloud" aria-label="Instituições">
         <li>Hospital São Lucas</li>
-        <li>Corre Rio</li>
         <li>UFRJ</li>
+        <li>Corre Rio</li>
         <li>ASBRAN</li>
         <li>HUCFF</li>
+        <li>Estácio</li>
       </ul>
+      <h2>Instituições onde<br>atuei e estudei</h2>
     </section>
 
     <!-- PERFIS -->
-    <section class="personas wrap">
-      <h2 class="center">Pra quem eu atendo</h2>
-      <article class="persona">
-        <div class="persona-art pa-1" aria-hidden="true"><svg><use href="#limao"/></svg></div>
-        <div>
-          <h3>Profissional com a agenda cheia</h3>
-          <p>Marmitas planejadas para a semana inteira, lanches que cabem na bolsa e estratégias para almoços de trabalho e viagens.</p>
-        </div>
-      </article>
-      <article class="persona flip">
-        <div class="persona-art pa-2" aria-hidden="true"><svg><use href="#cenoura"/></svg></div>
-        <div>
-          <h3>Atleta amador</h3>
-          <p>Nutrição para corrida, ciclismo e triathlon: carboidrato na medida, hidratação e plano de prova do 10 km à maratona.</p>
-        </div>
-      </article>
-      <article class="persona">
-        <div class="persona-art pa-3" aria-hidden="true"><svg><use href="#brocolis"/></svg></div>
-        <div>
-          <h3>Família</h3>
-          <p>Cardápio único para a casa toda, introdução alimentar e ideias para crianças comerem mais verduras sem briga na mesa.</p>
-        </div>
-      </article>
+    <section id="perfis" class="screen personas">
+      <div class="carousel" data-index="0">
+        <article class="p-card">
+          <div class="p-art pa1" aria-hidden="true"><svg><use href="#limao"/></svg><svg><use href="#folha"/></svg></div>
+          <h3>Profissional</h3><p>Marmitas para a semana e lanches que cabem na bolsa.</p>
+          <a class="pill-btn sm" href="#contato"><span class="ico"><svg aria-hidden="true"><use href="#seta"/></svg></span>Agendar</a>
+        </article>
+        <article class="p-card">
+          <div class="p-art pa2" aria-hidden="true"><svg><use href="#cenoura"/></svg><svg><use href="#frango"/></svg></div>
+          <h3>Atleta</h3><p>Carboidrato na medida e plano de prova, do 10 km à maratona.</p>
+          <a class="pill-btn sm" href="#contato"><span class="ico"><svg aria-hidden="true"><use href="#seta"/></svg></span>Agendar</a>
+        </article>
+        <article class="p-card">
+          <div class="p-art pa3" aria-hidden="true"><svg><use href="#brocolis"/></svg><svg><use href="#tomate"/></svg></div>
+          <h3>Família</h3><p>Um cardápio para a casa toda, das crianças aos avós.</p>
+          <a class="pill-btn sm" href="#contato"><span class="ico"><svg aria-hidden="true"><use href="#seta"/></svg></span>Agendar</a>
+        </article>
+      </div>
+      <div class="car-nav">
+        <button class="round" data-dir="-1" aria-label="Perfil anterior">←</button>
+        <button class="round" data-dir="1" aria-label="Próximo perfil">→</button>
+      </div>
+      <h2>Pensado para o seu gosto,<br>feito para o seu dia.</h2>
     </section>
 
-    <!-- PRATO / BOWL -->
-    <section class="bowl-section">
-      <div class="wrap bowl-grid">
-        <div>
-          <h2>O que vai no seu prato</h2>
-          <p class="sub">O método que uso em consultório: simples de lembrar, fácil de montar em casa ou no restaurante.</p>
+    <!-- PRATO -->
+    <section id="prato" class="screen plate-sec">
+      <p class="chip chip-plain">Ingredientes que importam</p>
+      <h2 class="plate-title" aria-live="polite">Frango grelhado com quinoa<br>e legumes salteados</h2>
+      <div class="plate-stage">
+        <svg class="wires" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M200 60 C 330 80, 380 200, 430 330"/><path d="M160 180 C 300 190, 360 260, 420 360"/><path d="M120 300 C 260 300, 330 330, 410 400"/>
+          <path d="M800 60 C 670 80, 620 200, 570 330"/><path d="M840 180 C 700 190, 640 260, 580 360"/><path d="M880 300 C 740 300, 670 330, 590 400"/>
+        </svg>
+        <ul class="ing left"><li data-k="0">Vegetais</li><li data-k="1">Proteína</li><li data-k="2">Grãos</li></ul>
+        <ul class="ing right"><li data-k="3">Fruta</li><li data-k="4">Ervas</li><li data-k="5">Molho</li></ul>
+        <div class="big-dish">
+          <div class="dish-inner"></div>
         </div>
-        <figure class="big-bowl">
-          <div class="plate-food" role="img" aria-label="Prato dividido: metade vegetais, um quarto proteínas, um quarto carboidratos">
-            <svg class="pf pf1"><use href="#brocolis"/></svg>
-            <svg class="pf pf2"><use href="#folha"/></svg>
-            <svg class="pf pf3"><use href="#tomate"/></svg>
-            <svg class="pf pf4"><use href="#abacate"/></svg>
-            <svg class="pf pf5"><use href="#limao"/></svg>
-          </div>
-          <figcaption class="lbl l1"><strong>½ vegetais</strong>folhas e legumes coloridos</figcaption>
-          <figcaption class="lbl l2"><strong>¼ proteína</strong>ovos, peixe, frango ou leguminosas</figcaption>
-          <figcaption class="lbl l3"><strong>¼ carboidrato</strong>arroz, batata, mandioca ou grãos</figcaption>
-          <figcaption class="lbl l4"><strong>+ gordura boa</strong>azeite, abacate e castanhas</figcaption>
-        </figure>
+        <button class="round prev" data-step="-1" aria-label="Prato anterior">←</button>
+        <button class="round next" data-step="1" aria-label="Próximo prato">→</button>
       </div>
     </section>
 
     <!-- CURRÍCULO -->
-    <section id="experiencia" class="cv wrap">
-      <h2>Currículo</h2>
+    <section id="curriculo" class="screen cv">
+      <div class="orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p class="chip chip-plain">Onde a prática começa</p>
+      <h2 class="cv-title">Minha trajetória<br>em <span class="inline-art" aria-hidden="true"><svg><use href="#brocolis"/></svg><svg><use href="#tomate"/></svg></span> <em>ação</em></h2>
+      <p class="muted cv-lead">Nutricionista formada pela UFRJ, com residência hospitalar, especialização em nutrição clínica e pós em nutrição esportiva.</p>
+
       <div class="cv-grid">
-        <div>
-          <h3 class="cv-title">Experiência</h3>
-          <ol class="timeline">
-            <li><span class="when">2021 — hoje</span><h4>Consultório próprio</h4><p class="where">Botafogo, Rio de Janeiro</p><p>Atendimento clínico e esportivo, presencial e online.</p></li>
-            <li><span class="when">2019 — 2023</span><h4>Nutricionista esportiva</h4><p class="where">Assessoria Corre Rio</p><p>Planejamento nutricional de 120 atletas amadores, de 10 km à maratona.</p></li>
-            <li><span class="when">2017 — 2021</span><h4>Nutricionista clínica</h4><p class="where">Hospital São Lucas</p><p>Terapia nutricional em nefrologia e endocrinologia.</p></li>
-            <li><span class="when">2016 — 2017</span><h4>Residência em nutrição clínica</h4><p class="where">Hospital Universitário Clementino Fraga Filho</p><p>Clínica médica, pediatria, oncologia e UTI.</p></li>
+        <div class="cv-col">
+          <h3>Experiência</h3>
+          <ol class="tl">
+            <li><span>2021 — hoje</span><b>Consultório próprio</b><em>Botafogo, Rio de Janeiro</em><p>Atendimento clínico e esportivo, presencial e online.</p></li>
+            <li><span>2019 — 2023</span><b>Nutricionista esportiva</b><em>Assessoria Corre Rio</em><p>Planejamento de 120 atletas amadores.</p></li>
+            <li><span>2017 — 2021</span><b>Nutricionista clínica</b><em>Hospital São Lucas</em><p>Terapia nutricional em nefrologia e endocrinologia.</p></li>
+            <li><span>2016 — 2017</span><b>Residência em nutrição clínica</b><em>HU Clementino Fraga Filho</em><p>Clínica médica, pediatria, oncologia e UTI.</p></li>
           </ol>
         </div>
-        <div>
-          <h3 class="cv-title">Formação</h3>
-          <ol class="timeline">
-            <li><span class="when">2020</span><h4>Pós-graduação em Nutrição Esportiva</h4><p class="where">Universidade Estácio de Sá</p></li>
-            <li><span class="when">2018</span><h4>Especialização em Nutrição Clínica</h4><p class="where">ASBRAN — título de especialista</p></li>
-            <li><span class="when">2015</span><h4>Bacharelado em Nutrição</h4><p class="where">Universidade Federal do Rio de Janeiro</p></li>
+        <div class="cv-col">
+          <h3>Formação</h3>
+          <ol class="tl">
+            <li><span>2020</span><b>Pós em Nutrição Esportiva</b><em>Universidade Estácio de Sá</em></li>
+            <li><span>2018</span><b>Especialização em Nutrição Clínica</b><em>ASBRAN — título de especialista</em></li>
+            <li><span>2015</span><b>Bacharelado em Nutrição</b><em>Universidade Federal do Rio de Janeiro</em></li>
           </ol>
-          <h3 class="cv-title">Especialidades</h3>
-          <ul class="tags">
-            <li>Nutrição clínica</li><li>Diabetes</li><li>Saúde cardiovascular</li><li>Endurance</li><li>Emagrecimento</li><li>Vegetariana e vegana</li><li>Saúde intestinal</li><li>Comportamento alimentar</li>
-          </ul>
+          <h3>Especialidades</h3>
+          <div class="chips wrap-chips">
+            <span class="chip">Nutrição clínica</span><span class="chip">Diabetes</span><span class="chip">Saúde cardiovascular</span><span class="chip">Endurance</span><span class="chip">Emagrecimento</span><span class="chip">Vegetariana e vegana</span><span class="chip">Saúde intestinal</span><span class="chip">Comportamento alimentar</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ATENDIMENTO -->
-    <section class="steps-section wrap">
-      <h2 class="center">Como funciona</h2>
-      <ol class="steps">
-        <li><h3>Primeira consulta</h3><p>Uma hora sobre rotina, histórico, exames e preferências, com avaliação corporal.</p></li>
-        <li><h3>Plano alimentar</h3><p>Em até 3 dias: plano, lista de compras e receitas no aplicativo.</p></li>
-        <li><h3>Retornos</h3><p>A cada 30 ou 45 dias para ajustar. Dúvidas pelo WhatsApp entre as consultas.</p></li>
+    <!-- CONTATO -->
+    <section id="contato" class="screen contact">
+      <p class="chip chip-plain">Consultas de segunda a sábado</p>
+      <h2>Pronto para<br>comer de verdade?</h2>
+      <ol class="how">
+        <li><b>Primeira consulta</b><span class="muted">Uma hora sobre rotina, exames e preferências.</span></li>
+        <li><b>Plano alimentar</b><span class="muted">Em até 3 dias, com lista de compras e receitas.</span></li>
+        <li><b>Retornos</b><span class="muted">A cada 30 ou 45 dias, com dúvidas pelo WhatsApp.</span></li>
       </ol>
-    </section>
-
-    <!-- CTA -->
-    <section id="contato" class="join">
-      <svg class="float j1" aria-hidden="true"><use href="#brocolis"/></svg>
-      <svg class="float j2" aria-hidden="true"><use href="#tomate"/></svg>
-      <svg class="float j3" aria-hidden="true"><use href="#abacate"/></svg>
-      <h2>Pronto pra comer de verdade?</h2>
-      <p>Consultas de segunda a sábado, em Botafogo ou por videochamada.</p>
-      <a class="btn btn-lime btn-big" href="https://wa.me/5521999999999">Agendar pelo WhatsApp</a>
+      <a class="pill-btn lg" href="https://wa.me/5521999999999"><span class="ico"><svg aria-hidden="true"><use href="#seta"/></svg></span>Agendar pelo WhatsApp</a>
+      <ul class="contact-list">
+        <li><small>E-mail</small><a href="mailto:contato@marinacouto.com.br">contato@marinacouto.com.br</a></li>
+        <li><small>Instagram</small><a href="https://instagram.com/">@marinacouto.nutri</a></li>
+        <li><small>Endereço</small>Rua Voluntários da Pátria, 000 — Botafogo</li>
+      </ul>
     </section>
   </main>
 
   <footer class="footer">
-    <svg class="hills" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M0 80 C 200 20, 380 20, 560 60 S 900 110, 1100 50 S 1360 10, 1440 40 L1440 120 L0 120 Z" fill="#1d4a37"/>
-      <path d="M0 100 C 240 60, 420 70, 640 95 S 1000 60, 1200 85 S 1400 100, 1440 90 L1440 120 L0 120 Z" fill="#12372a"/>
-    </svg>
-    <div class="footer-inner wrap">
-      <div>
-        <a class="brand brand-light" href="#">MARINA<span>couto</span></a>
-        <p>Nutricionista clínica e esportiva<br>CRN-4 12345</p>
-      </div>
-      <div>
-        <h4>Navegue</h4>
-        <ul><li><a href="#sobre">Sobre</a></li><li><a href="#objetivos">Objetivos</a></li><li><a href="#experiencia">Currículo</a></li></ul>
-      </div>
-      <div>
-        <h4>Contato</h4>
-        <ul>
-          <li><a href="https://wa.me/5521999999999">(21) 99999-9999</a></li>
-          <li><a href="mailto:contato@marinacouto.com.br">contato@marinacouto.com.br</a></li>
-          <li><a href="https://instagram.com/">@marinacouto.nutri</a></li>
-          <li>Rua Voluntários da Pátria, 000 — Botafogo</li>
-        </ul>
-      </div>
-    </div>
-    <p class="copy">© 2026 Marina Couto</p>
+    <span>© 2026 Marina Couto · Nutricionista CRN-4 12345</span>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
